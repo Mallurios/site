@@ -17,6 +17,7 @@
 :root{--supp:#E2725B;--supp-bg:#FBE9E4;--bg:#F6F5F2;--card:#FFFFFF;--ink:#111111;--soft:#8A8A8E;--line:#ECEAE6;--fill:#F1EFEB;
 --agua:#3B8FD9;--agua-bg:#E6F1FB;--treino:#E0A100;--treino-bg:#FBF2DA;--comida:#3FA27A;--comida-bg:#E3F3EC;--mente:#8E6CC9;--mente-bg:#EFE9F8}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{overscroll-behavior-y:none}
 body{background:var(--bg);color:var(--ink);font:400 15px/1.45 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,system-ui,sans-serif;display:flex;justify-content:center;min-height:100vh;-webkit-font-smoothing:antialiased}
 .app{width:100%;max-width:460px;padding:calc(64px + env(safe-area-inset-top)) 20px 110px}
 h1{font-size:30px;font-weight:700;letter-spacing:-.02em;line-height:1.1}
@@ -25,7 +26,7 @@ h3{font-size:16px;font-weight:600;letter-spacing:-.01em}
 p{color:var(--soft)}
 .eyebrow{font-size:13px;font-weight:600;color:var(--soft)}
 .sec{font-size:13px;font-weight:600;color:var(--soft);margin:28px 4px 10px;text-transform:uppercase;letter-spacing:.04em}
-.topbar{position:fixed;top:0;left:50%;transform:translateX(-50%);width:100%;max-width:460px;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:calc(12px + env(safe-area-inset-top)) 20px 10px;background:rgba(246,245,242,.86);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.topbar{position:fixed;top:0;left:0;right:0;margin:0 auto;width:100%;max-width:460px;-webkit-transform:translateZ(0);z-index:20;display:flex;justify-content:space-between;align-items:center;padding:calc(12px + env(safe-area-inset-top)) 20px 10px;background:var(--bg)}
 .logo{font-size:17px;font-weight:700;letter-spacing:-.01em}.logo span{color:var(--treino)}
 .date{display:flex;gap:6px;align-items:center;font-size:14px;font-weight:600}
 .date button{background:var(--card);border:none;width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:16px;color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.06)}
@@ -104,6 +105,16 @@ p{color:var(--soft)}
 .welcome .in{max-width:380px;width:100%}
 .foot{font-size:11.5px;color:var(--soft);text-align:center;margin-top:10px;line-height:1.5}
 .foot a{color:var(--soft)}
+.toast{position:fixed;left:0;right:0;margin:0 auto;bottom:calc(84px + env(safe-area-inset-bottom));width:max-content;background:var(--ink);color:#fff;font-size:13px;font-weight:600;padding:8px 14px;border-radius:99px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:40}
+.toast.on{opacity:1}
+.sugg{border-top:1px solid var(--line);padding:12px 2px 6px;display:none}
+.editing .sugg{display:block}
+.more{background:none;border:none;color:var(--soft);font:600 14px -apple-system,BlinkMacSystemFont,system-ui,sans-serif;cursor:pointer;margin:18px auto 0;display:block}
+.mealsum{padding:10px 0;border-top:1px solid var(--line)}
+.mealsum:first-of-type{border:none}
+.mealsum h4{font-size:14px;font-weight:600}
+.mealsum p{font-size:13.5px;color:var(--ink);margin-top:2px}
+.mealsum small{font-size:12px;color:var(--soft)}
 .c-supp{background:var(--supp-bg)}.c-supp svg{stroke:var(--supp)}
 .dots i.s{background:var(--supp)}
 .week{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
@@ -152,7 +163,7 @@ input:focus,textarea:focus{outline:none;border-color:#D8D5CF;background:#fff}
 .breath{display:grid;place-items:center;height:230px}
 .circle{width:112px;height:112px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#D9CCF0,#9F84D3);display:grid;place-items:center;color:#fff;font-size:16px;font-weight:600;transition:transform 4s ease-in-out;box-shadow:0 0 0 18px rgba(142,108,201,.10),0 0 0 38px rgba(142,108,201,.05)}
 .center{text-align:center}
-nav{position:fixed;left:50%;transform:translateX(-50%);bottom:0;width:100%;max-width:460px;background:rgba(255,255,255,.92);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-top:1px solid var(--line);display:flex;padding:8px 6px calc(8px + env(safe-area-inset-bottom));z-index:30}
+nav{position:fixed;left:0;right:0;margin:0 auto;bottom:0;width:100%;max-width:460px;background:#fff;-webkit-transform:translateZ(0);border-top:1px solid var(--line);display:flex;padding:8px 6px calc(8px + env(safe-area-inset-bottom));z-index:30}
 nav button{flex:1;background:none;border:none;display:flex;flex-direction:column;align-items:center;gap:3px;font:500 10.5px -apple-system,BlinkMacSystemFont,system-ui,sans-serif;color:#9A9A9E;cursor:pointer;padding:4px 0}
 nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 nav button.on{color:var(--ink)}
@@ -215,6 +226,7 @@ nav button.on{color:var(--ink)}
     <div class="sec" style="display:flex;justify-content:space-between"><span>Vitaminas e shots</span><span id="supp-n" style="text-transform:none;letter-spacing:0"></span></div>
     <div class="card" style="padding:4px 16px 10px" id="supp-card">
       <div id="supp-list"></div>
+      <div class="sugg"><p style="font-size:13px;margin-bottom:2px">Toque em tudo o que você toma:</p><div class="chips" id="supp-sugg"></div></div>
       <div class="add-row"><input type="text" id="supp-new" placeholder="Ex.: Magnésio" maxlength="40"><button class="btn" id="supp-add">Adicionar</button></div>
       <div class="supp-foot"><button class="linkbtn" id="supp-all">Marcar todos</button><button class="linkbtn" id="supp-edit" style="color:var(--soft)">Editar lista</button></div>
     </div>
@@ -256,14 +268,17 @@ nav button.on{color:var(--ink)}
       <div class="seg" id="seg"></div>
       <div id="rot-body"></div>
     </div>
+    <button class="more" id="more-btn">Fez outra atividade? Registrar</button>
+    <div id="manual" style="display:none">
     <div class="card">
-      <div class="switch"><div><h3>Treinei hoje</h3><p style="font-size:13px">Academia ou qualquer movimento</p></div><button class="tg" id="tg-treino" aria-label="Treinei hoje"></button></div>
+      <div class="switch"><div><h3>Outra atividade</h3><p style="font-size:13px">Pilates, caminhada, dança ou outro movimento</p></div><button class="tg" id="tg-treino" aria-label="Fiz outra atividade"></button></div>
     </div>
     <div class="card" id="treino-det">
       <div class="field" style="margin-top:0"><span>Tipo</span><div class="chips" id="tipos"></div></div>
       <div class="field"><span>Duração (minutos)</span><input type="number" id="minutos" min="0" max="600" inputmode="numeric" placeholder="45"></div>
       <div class="field"><span>Exercícios</span><textarea id="treino-notas" placeholder="Ex.: agachamento 4x12, leg press 3x10, esteira 15 min"></textarea></div>
       <div class="field"><span>Como o corpo respondeu</span><div class="chips" id="energia"></div></div>
+    </div>
     </div>
   </section>
 
@@ -285,6 +300,7 @@ nav button.on{color:var(--ink)}
     </div>
     <div class="card"><div style="display:flex;justify-content:space-between;align-items:baseline"><h3>Água por dia</h3><p id="r-agua-m" style="font-size:13px"></p></div><div class="chart" id="chart"></div><div class="chart-l" id="chart-l"></div></div>
     <div class="sum-grid" id="sumgrid"></div>
+    <div class="card"><h3>No seu prato</h3><p style="font-size:12.5px;margin-top:2px">O que mais apareceu em cada refeição</p><div id="r-meals" style="margin-top:8px"></div></div>
     <div class="card"><h3>Em poucas palavras</h3><p id="r-txt" style="margin-top:6px;color:var(--ink);font-size:14.5px"></p></div>
     <button class="btn full" id="r-copy">Copiar resumo</button>
     <p class="center" id="r-copied" style="font-size:12.5px;margin-top:8px;min-height:16px"></p>
@@ -309,6 +325,7 @@ nav button.on{color:var(--ink)}
   </section>
 </div>
 
+<div class="toast" id="toast">Salvo ✓</div>
 <nav>
   <button class="on" data-v="hoje"><svg><use href="#i-home"/></svg>Hoje</button>
   <button data-v="agua"><svg><use href="#i-agua"/></svg>Água</button>
@@ -394,20 +411,22 @@ async function loadDay(k){
   let d=null;
   if(mode==='db'){
     try{const s=await db.doc('data/users/'+uid+'/d'+k.replace(/-/g,'')).get();if(s.exists)d=JSON.parse(JSON.stringify(s.data()))}catch(e){}
+    if(!d)d=LS.get('d'+k);
   }else d=LS.get('d'+k);
   d=Object.assign(blank(),d||{});cache[k]=d;return d;
 }
-let saveT=null;
+let saveT=null,toastT=null,pend=null;
+function toast(){const t=$('toast');t.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('on'),1200)}
 function save(){
-  cache[keyOf(cur)]=day;
-  clearTimeout(saveT);
-  saveT=setTimeout(async()=>{
-    const k=keyOf(cur);
-    if(mode==='db'){
-      try{await db.doc('data/users/'+uid+'/d'+k.replace(/-/g,'')).set(day);st('Salvo ✓')}catch(e){LS.set('d'+k,day);st('Salvo neste aparelho')}
-    }else{LS.set('d'+k,day);st('Salvo neste aparelho')}
-  },500);
+  const k=keyOf(cur);cache[k]=day;
+  LS.set('d'+k,day);toast();
+  if(mode==='db'){pend={k,d:JSON.parse(JSON.stringify(day))};clearTimeout(saveT);saveT=setTimeout(flush,400)}
 }
+async function flush(){
+  if(!pend||mode!=='db')return;const {k,d}=pend;pend=null;
+  try{await db.doc('data/users/'+uid+'/d'+k.replace(/-/g,'')).set(d);st('Seus registros ficam salvos na sua conta')}catch(e){st('Salvo neste aparelho')}
+}
+addEventListener('pagehide',flush);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')flush()});
 async function saveSettings(){
   if(mode==='db'){try{await db.doc('data/users/'+uid+'/settings').set(settings)}catch(e){}}
   LS.set('settings',settings);
@@ -447,6 +466,7 @@ function renderAll(){
   // treino
   $('tg-treino').classList.toggle('on',day.treino);$('treino-det').style.opacity=day.treino?1:.5;
   renderRot();
+  if(day.treino&&!day.rotina&&!(day.corrida&&day.corrida.done)){$('manual').style.display='block';$('more-btn').textContent='Fechar'}
   chips('tipos',TIPOS,day.tipos,true,v=>{day.tipos=v;day.treino=true;save();renderAll()});
   chips('energia',ENERGIA,day.energia?[day.energia]:[],false,v=>{day.energia=v[0]||'';save()});
   keep('minutos',day.minutos);keep('treino-notas',day.treinoNotas);
@@ -461,11 +481,14 @@ function renderAll(){
   renderWeek();
 }
 let editing=false;
+const SUGG=['Vitamina B12','Vitamina C','Vitamina D','Ômega 3','Shot matinal','Magnésio','Creatina','Colágeno','Ferro','Multivitamínico'];
 function renderSupps(){
   const box=$('supp-list');box.innerHTML='';const list=settings.supps||[];
-  $('supp-card').classList.toggle('editing',editing);$('supp-edit').textContent=editing?'Concluir':'Editar lista';
-  if(!list.length){const p=document.createElement('p');p.style.cssText='font-size:13px;padding:14px 2px 4px';p.textContent='Toque no que você toma para montar sua lista:';box.appendChild(p);
-    const c=document.createElement('div');c.className='chips';c.style.paddingBottom='10px';['Vitamina D','Vitamina B12','Vitamina C','Ômega 3','Magnésio','Creatina','Colágeno','Ferro','Multivitamínico','Shot matinal'].forEach(v=>{const bt=document.createElement('button');bt.textContent='+ '+v;bt.onclick=()=>{settings.supps=(settings.supps||[]).concat(v);saveSettings();renderAll()};c.appendChild(bt)});box.appendChild(c)}
+  if(!list.length&&!editing)editing=true;
+  $('supp-card').classList.toggle('editing',editing);$('supp-edit').textContent=editing?'Pronto':'Editar lista';$('supp-all').style.visibility=editing?'hidden':'visible';
+  const sg=$('supp-sugg');sg.innerHTML='';
+  SUGG.filter(v=>!list.includes(v)).forEach(v=>{const bt=document.createElement('button');bt.textContent='+ '+v;bt.onclick=()=>{settings.supps=(settings.supps||[]).concat(v);saveSettings();renderAll()};sg.appendChild(bt)});
+  if(!list.length){const p=document.createElement('p');p.style.cssText='font-size:13px;padding:14px 2px 6px';p.textContent='Monte sua lista uma vez e depois é só marcar o que tomou em cada dia.';box.appendChild(p)}
   list.forEach(name=>{const on=(day.supps||[]).includes(name);const r=document.createElement('div');r.className='supp'+(on?' on':'');
     r.innerHTML='<div class="ck">✓</div><div class="ico c-supp" style="width:34px;height:34px;border-radius:10px"><svg style="width:18px;height:18px"><use href="#i-supp"/></svg></div><div class="nm"></div><button class="x" aria-label="Remover">×</button>';
     r.querySelector('.nm').textContent=name;
@@ -547,10 +570,11 @@ async function renderWeek(){
 document.querySelectorAll('[data-add]').forEach(b=>b.onclick=()=>{const ml=+b.dataset.add;day.agua+=ml;day.aguaLog=(day.aguaLog||[]).concat(ml);save();renderAll()});
 $('undo').onclick=()=>{const l=(day.aguaLog||[]).slice();const ml=l.pop();if(ml){day.agua=Math.max(0,day.agua-ml);day.aguaLog=l;save();renderAll()}};
 $('meta').addEventListener('change',e=>{const v=parseFloat(String(e.target.value).replace(',','.'));if(v>=0.5&&v<=6){settings.meta=v;saveSettings();renderAll()}});
-$('supp-edit').onclick=()=>{editing=!editing;renderAll()};
+$('supp-edit').onclick=()=>{if(editing&&!(settings.supps||[]).length)return;editing=!editing;renderAll()};
 $('supp-all').onclick=()=>{day.supps=(settings.supps||[]).slice();save();renderAll()};
 $('supp-add').onclick=()=>{const v=$('supp-new').value.trim();if(v&&!(settings.supps||[]).includes(v)){settings.supps=(settings.supps||[]).concat(v);saveSettings();$('supp-new').value='';renderAll()}};
 $('supp-new').addEventListener('keydown',e=>{if(e.key==='Enter')$('supp-add').click()});
+$('more-btn').onclick=()=>{const m=$('manual');const op=m.style.display==='none';m.style.display=op?'block':'none';$('more-btn').textContent=op?'Fechar':'Fez outra atividade? Registrar'};
 $('tg-treino').onclick=()=>{day.treino=!day.treino;save();renderAll()};
 $('minutos').addEventListener('input',e=>{day.minutos=e.target.value;if(e.target.value)day.treino=true;save();renderAll()});
 $('treino-notas').addEventListener('input',e=>{day.treinoNotas=e.target.value;save()});
@@ -605,6 +629,16 @@ async function renderResumo(){
   cards.forEach(([c,t,v,u,p])=>{const el=document.createElement('div');el.className='card';el.innerHTML='<small><i></i></small><b></b><p></p>';el.querySelector('i').style.background=c;el.querySelector('small').append(t);const b=el.querySelector('b');b.append(String(v));if(u){const em=document.createElement('em');em.textContent=' '+u.trim();b.append(em)}el.querySelector('p').textContent=p;g.appendChild(el)});
   const plab=per==='w'?'Nesta semana':'Neste mês';const nome=NAME();
   const txt=(reg?`${plab}${nome?', '+nome:''}, você registrou ${reg} de ${past.length} dias. Treinou em ${treinos} ${treinos===1?'dia':'dias'}${runs.length?` (${runs.length} ${runs.length===1?'corrida':'corridas'}, ${km.toFixed(1).replace('.',',')} km)`:''}, bateu a meta de água em ${aguaDias} ${aguaDias===1?'dia':'dias'} e tomou todas as vitaminas em ${vit}. ${hum!=null?`Seu humor médio foi "${MOODS[Math.round(hum)][1].toLowerCase()}"`:'Você não registrou o humor'}${sono?` e você dormiu em média ${sono.toFixed(1).replace('.',',')} h`:''}. Cada registro é um jeito de se olhar com mais atenção.`:'Ainda não há registros neste período. Comece pelo que for mais fácil hoje: um copo de água já conta.');
+  const STOP=new Set(['de','da','do','das','dos','com','e','a','o','as','os','um','uma','no','na','em','pra','para','sem','meu','minha','só','so','mais','pouco','muito','bem']);
+  const rm=$('r-meals');rm.innerHTML='';let anyM=false;
+  MEALS.forEach(([k,l])=>{const cnt={},sc={};let nn=0;
+    data.forEach(x=>{const m=x.meals&&x.meals[k];if(!m)return;(m.s||[]).forEach(v=>sc[v]=(sc[v]||0)+1);const t=(m.t||'').toLowerCase().trim();if(!t)return;nn++;
+      const seen=new Set();t.split(/,|;|\+|\/|\n|\be\b|\bcom\b/).map(w=>w.replace(/[.!?()"]/g,'').trim()).filter(w=>w.length>2&&!STOP.has(w)).forEach(w=>{w=w.replace(/^(um|uma|uns|umas|o|a|os|as)\s+/,'');if(!seen.has(w)){seen.add(w);cnt[w]=(cnt[w]||0)+1}})});
+    const top=Object.entries(cnt).sort((a,b)=>b[1]-a[1]).slice(0,3);const ts=Object.entries(sc).sort((a,b)=>b[1]-a[1])[0];
+    const el=document.createElement('div');el.className='mealsum';el.innerHTML='<h4></h4><p></p><small></small>';el.querySelector('h4').textContent=l;
+    if(nn){anyM=true;el.querySelector('p').textContent=top.map(([w,c])=>w.charAt(0).toUpperCase()+w.slice(1)+(c>1?' ('+c+'×)':'')).join(' · ');el.querySelector('small').textContent=nn+' '+(nn===1?'registro':'registros')+(ts?' · na maioria das vezes: '+ts[0].toLowerCase():'')}
+    else{el.querySelector('p').textContent='Sem registros no período';el.querySelector('p').style.color='var(--soft)'}
+    rm.appendChild(el)});
   $('r-txt').textContent=txt;
   $('r-copy').onclick=async()=>{const full='Resumo Ritmo · '+$('plabel').textContent+'\n\n'+txt+'\n\nÁgua na meta: '+aguaDias+'/'+past.length+' dias\nTreinos: '+treinos+' dias ('+musc+' musculação, '+runs.length+' corridas, '+km.toFixed(1).replace('.',',')+' km)\nVitaminas completas: '+vit+'/'+past.length+' dias\nSono médio: '+(sono?sono.toFixed(1).replace('.',',')+' h':'—')+'\nRespiração: '+resp+'×';
     try{await navigator.clipboard.writeText(full);$('r-copied').textContent='Resumo copiado ✓'}catch(e){$('r-copied').textContent='Não foi possível copiar aqui. Selecione o texto acima e copie.'}};
