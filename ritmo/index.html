@@ -182,6 +182,71 @@ nav button{flex:1;background:none;border:none;display:flex;flex-direction:column
 nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 nav button.on{color:var(--olive)}
 nav button.on svg{stroke-width:2.2}
+/* mais */
+.back{background:none;border:none;color:var(--olive);font:600 15px -apple-system,BlinkMacSystemFont,system-ui,sans-serif;cursor:pointer;padding:0 0 12px;display:block}
+.mi{display:flex;align-items:center;gap:14px;padding:12px 2px;cursor:pointer}
+.mi+.mi{border-top:1px solid var(--line)}
+.mi .e,.ebox{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;font-size:21px;flex-shrink:0}
+.mi .t{flex:1;min-width:0}.mi .t p{font-size:12.5px}
+.mi .chev,.chev2{color:#C7C7CC;font-size:20px}
+.c-hab{background:#9C7B5B}.c-hab svg{stroke:#fff}
+.hab{display:flex;align-items:center;gap:12px;padding:12px 2px;cursor:pointer;user-select:none}
+.hab+.hab{border-top:1px solid var(--line)}
+.hab.on .ck{background:var(--olive);border-color:var(--olive);color:#fff}
+.hab .nm{font-weight:500}.hab.on .nm{color:var(--soft)}
+.dots7{display:flex;gap:4px;margin-top:5px}.dots7 i{width:8px;height:8px;border-radius:50%;background:#DDDAD4}.dots7 i.on{background:var(--olive)}
+.streak{font-size:12px;color:var(--clay);font-weight:600;white-space:nowrap}
+.x,.xx{border:none;background:var(--fill);width:28px;height:28px;border-radius:50%;color:var(--soft);font-size:16px;cursor:pointer;flex-shrink:0}
+.hab .x{display:none}.editing .hab .x{display:block}.editing .hab .ck{display:none}
+.goal{padding:14px 0}.goal+.goal{border-top:1px solid var(--line)}
+.goal .top{display:flex;gap:12px;align-items:flex-start}
+.goal .ck{cursor:pointer;margin-top:1px}.goal.on .ck{background:var(--olive);border-color:var(--olive);color:#fff}
+.goal h4{font-size:15px;font-weight:600}.goal.on h4{color:var(--soft);text-decoration:line-through}
+.goal .pc{font-size:14px;font-weight:700;color:var(--olive);min-width:40px;text-align:right}
+input[type=range]{width:100%;accent-color:var(--olive);margin-top:10px}
+.empty{font-size:13px;padding:10px 2px}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.cal .h{font-size:11px;font-weight:600;color:var(--soft);text-align:center;padding-bottom:2px}
+.cal button{aspect-ratio:1;border:none;border-radius:12px;background:var(--fill);font:600 13px -apple-system,BlinkMacSystemFont,system-ui,sans-serif;color:var(--ink);cursor:pointer}
+.cal button.sel{box-shadow:0 0 0 2px var(--clay) inset}
+.cal button:disabled{opacity:.35;cursor:default}
+.scale{display:flex;gap:4px;align-items:center;justify-content:center;margin-top:14px;font-size:11.5px;color:var(--soft)}
+.scale i{width:14px;height:14px;border-radius:4px;display:inline-block}
+.wrow{padding:10px 0}.wrow+.wrow{border-top:1px solid var(--line)}
+.wrow .l{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.wrow .l span{font-weight:600;font-size:14.5px;display:flex;align-items:center;gap:8px}
+.wrow .l i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.wrow .l small{font-size:12px;color:var(--soft)}
+.wrow input{margin-top:6px}
+.dream-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.dream{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.dream .pic{height:124px;border-radius:0}
+.dream .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.dream .pic .badge{position:absolute;left:8px;top:8px;background:var(--olive);color:#fff;font-size:11px;font-weight:600;padding:4px 9px;border-radius:99px;z-index:2}
+.dream .b{padding:10px 10px 10px 12px;display:flex;gap:6px;align-items:center}
+.dream h4{font-size:14px;font-weight:600;flex:1;min-width:0;line-height:1.3}
+.dream.done h4{color:var(--soft)}
+.ok-btn{border:none;background:var(--treino-bg);color:var(--olive);width:28px;height:28px;border-radius:50%;font-size:13px;font-weight:700;cursor:pointer;flex-shrink:0}
+.dream.done .ok-btn{background:var(--olive);color:#fff}
+.emj button{font-size:20px;padding:6px 10px}
+.book{padding:12px 0}.book+.book{border-top:1px solid var(--line)}
+.book .top{display:flex;gap:12px;align-items:flex-start}
+.book h4{font-size:15px;font-weight:600}
+.book .pg{display:flex;gap:8px;align-items:center;margin-top:8px;font-size:13px;color:var(--soft)}
+.book .pg input{width:80px;margin-top:0;padding:8px 10px;text-align:center}
+.prog{height:8px;background:var(--fill);border-radius:99px;overflow:hidden;margin-top:8px}.prog div{height:100%;background:var(--olive);border-radius:99px}
+.mini{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.mini button{border:none;background:var(--fill);color:var(--soft);font:500 12.5px -apple-system,BlinkMacSystemFont,system-ui,sans-serif;padding:6px 10px;border-radius:99px;cursor:pointer}
+.msum{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.msum .card{margin-top:0;padding:12px}
+.msum small{font-size:11.5px;font-weight:600;color:var(--soft)}
+.msum b{display:block;font-size:16px;font-weight:700;letter-spacing:-.01em;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mrow{display:flex;align-items:center;gap:12px;padding:11px 0}.mrow+.mrow{border-top:1px solid var(--line)}
+.mrow .ebox{width:38px;height:38px;border-radius:12px;font-size:18px;background:var(--fill)}
+.mrow .t{flex:1;min-width:0}.mrow .t h4{font-size:14.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mrow .t p{font-size:12px}
+.mrow .v{font-weight:700;font-size:14.5px;white-space:nowrap}
+.cbar{margin-top:10px}.cbar .l{display:flex;justify-content:space-between;font-size:13px}.cbar .l b{font-weight:600}
+.cbar .prog div{background:var(--clay)}
+input[type=date]{width:100%;background:var(--fill);border:1.5px solid transparent;border-radius:14px;color:var(--ink);font:400 15px -apple-system,BlinkMacSystemFont,system-ui,sans-serif;padding:12px 12px;margin-top:8px;-webkit-appearance:none;min-height:48px}
 </style>
 </head>
 <body>
@@ -192,6 +257,8 @@ nav button.on svg{stroke-width:2.2}
 <symbol id="i-mente" viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-7.5-10.1A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.8c0 5.5-7.5 10.1-7.5 10.1z"/></symbol>
 <symbol id="i-supp" viewBox="0 0 24 24"><rect x="3.5" y="9" width="17" height="6" rx="3" transform="rotate(-45 12 12)"/><path d="M9.2 9.2l5.6 5.6"/></symbol>
 <symbol id="leaf" viewBox="0 0 200 200"><path d="M190 10 C150 40 110 80 70 130 S20 190 10 195" fill="none" stroke="#8A9A78" stroke-width="2"/><g fill="#A9B697"><ellipse cx="160" cy="34" rx="22" ry="8" transform="rotate(-35 160 34)"/><ellipse cx="140" cy="58" rx="24" ry="8" transform="rotate(20 140 58)"/><ellipse cx="118" cy="78" rx="24" ry="8" transform="rotate(-40 118 78)"/><ellipse cx="98" cy="104" rx="26" ry="9" transform="rotate(15 98 104)"/><ellipse cx="76" cy="124" rx="24" ry="8" transform="rotate(-45 76 124)"/><ellipse cx="56" cy="150" rx="22" ry="8" transform="rotate(10 56 150)"/></g></symbol>
+<symbol id="i-hab" viewBox="0 0 24 24"><path d="M4 12.5l4.5 4.5L20 6.5"/></symbol>
+<symbol id="i-mais" viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="2"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="2"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="2"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="2"/></symbol>
 <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
 </defs></svg>
 
@@ -244,6 +311,7 @@ nav button.on svg{stroke-width:2.2}
       <div class="row" data-go="treino"><div class="ico c-treino"><svg><use href="#i-treino"/></svg></div><div class="t"><h3>Treino</h3><p id="h-treino-sub">Ainda não registrado</p></div><div class="chev">›</div></div>
       <div class="row" data-go="comida"><div class="ico c-comida"><svg><use href="#i-comida"/></svg></div><div class="t"><h3>Alimentação</h3><p id="h-comida">0 de 4 refeições</p></div><div class="chev">›</div></div>
       <div class="row" data-go="mente"><div class="ico c-mente"><svg><use href="#i-mente"/></svg></div><div class="t"><h3>Saúde mental</h3><p id="h-resp">Humor e respiração</p></div><div class="chev">›</div></div>
+      <div class="row" data-go="habitos"><div class="ico c-hab"><svg><use href="#i-hab"/></svg></div><div class="t"><h3>Hábitos</h3><p id="h-hab">Seus hábitos do dia</p></div><div class="chev">›</div></div>
     </div>
 
     <div class="sec" style="display:flex;justify-content:space-between"><span>Vitaminas e shots</span><span id="supp-n" style="text-transform:none;letter-spacing:0"></span></div>
@@ -315,6 +383,7 @@ nav button.on svg{stroke-width:2.2}
 
   <!-- RESUMO -->
   <section class="view" id="v-resumo">
+    <button class="back" data-go="mais">‹ Mais</button>
     <div class="head"><h2>Resumo</h2><p style="margin-top:4px">Como foram os seus cuidados no período.</p></div>
     <div class="seg" id="per" style="grid-template-columns:1fr 1fr"><button data-p="w" class="on">Semana</button><button data-p="m">Mês</button></div>
     <div style="display:flex;justify-content:space-between;align-items:center;margin-top:14px">
@@ -348,6 +417,156 @@ nav button.on svg{stroke-width:2.2}
       <p class="center" style="font-size:12.5px;margin-top:12px">Concluídas hoje: <b id="b-count" style="color:var(--ink)">0</b></p>
     </div>
   </section>
+
+  <!-- MAIS -->
+  <section class="view" id="v-mais">
+    <div class="head"><h2>Mais</h2><p style="margin-top:4px">Sua rotina, sua visão e seu estilo de vida.</p></div>
+    <div class="sec">Rotina</div>
+    <div class="card" style="padding:4px 16px">
+      <div class="mi" data-go="habitos"><span class="e" style="background:var(--treino-bg)">✅</span><div class="t"><h3>Hábitos</h3><p id="mi-hab">Marque todo dia e veja a sequência</p></div><span class="chev">›</span></div>
+      <div class="mi" data-go="resumo"><span class="e" style="background:var(--agua-bg)">📊</span><div class="t"><h3>Resumo</h3><p>Sua semana e seu mês em números</p></div><span class="chev">›</span></div>
+    </div>
+    <div class="sec">Visão</div>
+    <div class="card" style="padding:4px 16px">
+      <div class="mi" data-go="metas"><span class="e" style="background:var(--comida-bg)">🎯</span><div class="t"><h3>Metas</h3><p>Do ano e do mês, com o quanto já caminhou</p></div><span class="chev">›</span></div>
+      <div class="mi" data-go="mes"><span class="e" style="background:var(--supp-bg)">🗓️</span><div class="t"><h3>Mês a mês</h3><p>Seus dias de cuidado no calendário</p></div><span class="chev">›</span></div>
+      <div class="mi" data-go="roda"><span class="e" style="background:var(--mente-bg)">🧭</span><div class="t"><h3>Roda da vida</h3><p>Como está cada área da sua vida hoje</p></div><span class="chev">›</span></div>
+      <div class="mi" data-go="rev"><span class="e" style="background:var(--treino-bg)">📝</span><div class="t"><h3>Revisão da semana</h3><p>O que foi bom, o que aprendeu, o que muda</p></div><span class="chev">›</span></div>
+      <div class="mi" data-go="mural"><span class="e" style="background:var(--comida-bg)">🌟</span><div class="t"><h3>Mural de sonhos</h3><p>O que você quer viver, com fotos</p></div><span class="chev">›</span></div>
+    </div>
+    <div class="sec">Estilo de vida</div>
+    <div class="card" style="padding:4px 16px">
+      <div class="mi" data-go="leit"><span class="e" style="background:var(--mente-bg)">📖</span><div class="t"><h3>Leituras</h3><p>O que está lendo e o que quer ler</p></div><span class="chev">›</span></div>
+      <div class="mi" data-go="din"><span class="e" style="background:var(--supp-bg)">💰</span><div class="t"><h3>Dinheiro</h3><p>Entradas, gastos e saldo do mês</p></div><span class="chev">›</span></div>
+    </div>
+  </section>
+
+  <!-- HÁBITOS -->
+  <section class="view" id="v-habitos">
+    <button class="back" data-go="mais">‹ Mais</button>
+    <div class="head"><h2>Hábitos</h2><p style="margin-top:4px">Pequenas ações repetidas viram quem você é.</p></div>
+    <div class="sec" style="display:flex;justify-content:space-between"><span id="hab-day">Hoje</span><span id="hab-n" style="text-transform:none;letter-spacing:0"></span></div>
+    <div class="card" style="padding:4px 16px 10px" id="hab-card">
+      <div id="hab-list"></div>
+      <div class="sugg"><p style="font-size:13px;margin-bottom:2px">Sugestões:</p><div class="chips" id="hab-sugg"></div></div>
+      <div class="add-row"><input type="text" id="hab-new" placeholder="Ex.: Chá antes de dormir" maxlength="40"><button class="btn" id="hab-add">Adicionar</button></div>
+      <div class="supp-foot"><span style="font-size:12.5px;color:var(--soft)">Bolinhas: últimos 7 dias</span><button class="linkbtn" id="hab-edit" style="color:var(--soft)">Editar lista</button></div>
+    </div>
+    <p class="foot" style="margin-top:14px">Para marcar outro dia, troque a data no topo.</p>
+  </section>
+
+  <!-- METAS -->
+  <section class="view" id="v-metas">
+    <button class="back" data-go="mais">‹ Mais</button>
+    <div class="head"><h2>Metas</h2><p style="margin-top:4px">O que você quer conquistar, e quanto já caminhou.</p></div>
+    <div class="sec" id="g-ano-h"></div><div class="card" id="g-ano" style="padding:4px 16px"></div>
+    <div class="sec" id="g-mes-h"></div><div class="card" id="g-mes" style="padding:4px 16px"></div>
+    <div class="card" style="margin-top:22px">
+      <h3>Nova meta</h3>
+      <input type="text" id="g-t" maxlength="80" placeholder="Ex.: Correr 5 km sem parar">
+      <div class="field"><span>Prazo</span><div class="chips" id="g-per"></div></div>
+      <div class="field"><span>Área</span><div class="chips" id="g-area"></div></div>
+      <button class="btn full" id="g-add">Adicionar meta</button>
+    </div>
+    <div id="g-old-w"><div class="sec">Metas anteriores</div><div class="card" id="g-old" style="padding:4px 16px"></div></div>
+  </section>
+
+  <!-- MÊS A MÊS -->
+  <section class="view" id="v-mes">
+    <button class="back" data-go="mais">‹ Mais</button>
+    <div class="head"><h2>Mês a mês</h2><p style="margin-top:4px">Cada quadrado é um dia. Quanto mais escuro, mais cuidados você registrou.</p></div>
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-top:14px">
+      <div class="date"><button id="cal-prev" aria-label="Mês anterior">‹</button></div><h3 id="cal-l"></h3><div class="date"><button id="cal-next" aria-label="Próximo mês">›</button></div>
+    </div>
+    <div class="card"><div class="cal" id="cal"></div>
+      <div class="scale">Menos <i style="background:var(--fill)"></i><i style="background:rgba(79,93,63,.3)"></i><i style="background:rgba(79,93,63,.55)"></i><i style="background:rgba(79,93,63,.8)"></i><i style="background:var(--olive)"></i> Mais</div></div>
+    <div class="sum-grid" id="cal-sum"></div>
+    <p class="foot" style="margin-top:14px">Toque num dia para ver ou completar o registro. Contam: água na meta, treino, 3 refeições, humor, respiração e vitaminas.</p>
+  </section>
+
+  <!-- RODA DA VIDA -->
+  <section class="view" id="v-roda">
+    <button class="back" data-go="mais">‹ Mais</button>
+    <div class="head"><h2>Roda da vida</h2><p style="margin-top:4px">Dê uma nota de 0 a 10 para cada área, do jeito que ela está hoje, não como deveria estar.</p></div>
+    <div class="card"><svg id="wheel" viewBox="-185 -150 370 300" style="width:100%;height:auto;display:block" role="img" aria-label="Roda da vida"></svg><p class="center" id="w-avg" style="font-size:13px;margin-top:6px"></p></div>
+    <div class="card" id="w-sl" style="padding:6px 16px"></div>
+    <button class="btn full" id="w-save">Salvar avaliação de hoje</button>
+    <p class="center" id="w-last" style="font-size:12.5px;margin-top:8px;min-height:16px"></p>
+    <div class="blk"><b>Como usar</b> · Refaça uma vez por mês. Escolha a área com a nota mais baixa e crie uma meta pequena para ela em Metas.</div>
+  </section>
+
+  <!-- REVISÃO -->
+  <section class="view" id="v-rev">
+    <button class="back" data-go="mais">‹ Mais</button>
+    <div class="head"><h2>Revisão da semana</h2><p style="margin-top:4px">Uns minutos, de preferência no domingo, para olhar a semana com carinho.</p></div>
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-top:14px">
+      <div class="date"><button id="rv-prev" aria-label="Semana anterior">‹</button></div><h3 id="rv-l"></h3><div class="date"><button id="rv-next" aria-label="Próxima semana">›</button></div>
+    </div>
+    <div class="card"><h3>Sua semana em números</h3><p id="rv-sum" style="margin-top:6px;color:var(--ink);font-size:14px"></p></div>
+    <div class="card">
+      <div class="field" style="margin-top:0"><span>Como foi a semana?</span></div>
+      <div class="moods" id="rv-nota" style="margin-top:8px"></div>
+      <div class="field"><span>O que foi bom?</span><textarea id="rv-bom" placeholder="Momentos, conquistas, pessoas..."></textarea></div>
+      <div class="field"><span>O que eu aprendi?</span><textarea id="rv-apr" placeholder="Sobre mim, sobre o trabalho, sobre os outros..."></textarea></div>
+      <div class="field"><span>O que foi difícil?</span><textarea id="rv-dif" placeholder="Sem julgamento, só observando"></textarea></div>
+      <div class="field"><span>Meu foco para a próxima semana</span><textarea id="rv-foco" placeholder="Uma ou duas coisas, no máximo"></textarea></div>
+    </div>
+    <p class="center" id="rv-count" style="font-size:12.5px;margin-top:10px"></p>
+  </section>
+
+  <!-- MURAL -->
+  <section class="view" id="v-mural">
+    <button class="back" data-go="mais">‹ Mais</button>
+    <div class="head"><h2>Mural de sonhos</h2><p style="margin-top:4px">O que você quer viver. Olhar sempre ajuda a lembrar para onde você está indo.</p></div>
+    <div class="dream-grid" id="d-grid"></div>
+    <div class="card" style="margin-top:16px">
+      <h3>Novo sonho</h3>
+      <input type="text" id="d-t" maxlength="60" placeholder="Ex.: Viajar para Portugal">
+      <div class="field"><span>Escolha um símbolo ou uma foto</span><div class="chips emj" id="d-em"></div></div>
+      <label class="btn ghost full" style="display:block;text-align:center">📷 <span id="d-file-l">Adicionar foto</span><input type="file" accept="image/*" id="d-file" style="display:none"></label>
+      <button class="btn full" id="d-add">Colocar no mural</button>
+    </div>
+  </section>
+
+  <!-- LEITURAS -->
+  <section class="view" id="v-leit">
+    <button class="back" data-go="mais">‹ Mais</button>
+    <div class="head"><h2>Leituras</h2><p style="margin-top:4px">O que você está lendo e o que quer ler.</p></div>
+    <a class="card" href="https://www.psirios.com/pausa/" target="_blank" rel="noopener" style="display:flex;gap:14px;align-items:center;text-decoration:none;color:inherit"><span class="ebox" style="background:var(--mente-bg)">🌿</span><div style="flex:1"><h3>Pausa</h3><p style="font-size:13px">Leituras curtas sobre autoestima, ansiedade e relações</p></div><span class="chev2">↗</span></a>
+    <div id="b-lists"></div>
+    <div class="card" style="margin-top:22px">
+      <h3>Adicionar livro</h3>
+      <input type="text" id="b-t" maxlength="80" placeholder="Título">
+      <input type="text" id="b-a" maxlength="60" placeholder="Autor(a), se quiser">
+      <div class="field"><span>Status</span><div class="chips" id="b-st"></div></div>
+      <div class="field"><span>Total de páginas (opcional)</span><input type="number" id="b-tot" min="1" max="5000" inputmode="numeric" placeholder="240"></div>
+      <button class="btn full" id="b-add">Adicionar</button>
+    </div>
+  </section>
+
+  <!-- DINHEIRO -->
+  <section class="view" id="v-din">
+    <button class="back" data-go="mais">‹ Mais</button>
+    <div class="head"><h2>Dinheiro</h2><p style="margin-top:4px">Para onde vai o seu dinheiro no mês.</p></div>
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-top:14px">
+      <div class="date"><button id="m-prev" aria-label="Mês anterior">‹</button></div><h3 id="m-l"></h3><div class="date"><button id="m-next" aria-label="Próximo mês">›</button></div>
+    </div>
+    <div class="msum" id="m-sum"></div>
+    <div class="card" id="m-cat-w"><h3>Gastos por categoria</h3><div id="m-cat"></div></div>
+    <div class="card">
+      <h3>Novo lançamento</h3>
+      <div class="seg" id="m-tipo" style="grid-template-columns:1fr 1fr"><button data-t="s" class="on">Saída</button><button data-t="e">Entrada</button></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+        <div class="field"><span>Valor (R$)</span><input type="number" id="m-v" inputmode="decimal" min="0" step="0.01" placeholder="0,00"></div>
+        <div class="field"><span>Data</span><input type="date" id="m-d"></div>
+      </div>
+      <div class="field"><span>Categoria</span><div class="chips" id="m-cats"></div></div>
+      <div class="field"><span>Descrição</span><input type="text" id="m-desc" maxlength="60" placeholder="Ex.: feira da semana"></div>
+      <button class="btn full" id="m-add">Adicionar</button>
+    </div>
+    <div class="card"><h3>Lançamentos do mês</h3><div id="m-list"></div></div>
+    <p class="foot" id="m-priv" style="margin-top:12px"></p>
+  </section>
 </div>
 
 <div class="toast" id="toast">Salvo ✓</div>
@@ -357,7 +576,7 @@ nav button.on svg{stroke-width:2.2}
   <button data-v="treino"><svg><use href="#i-treino"/></svg>Treino</button>
   <button data-v="comida"><svg><use href="#i-comida"/></svg>Comida</button>
   <button data-v="mente"><svg><use href="#i-mente"/></svg>Mente</button>
-  <button data-v="resumo"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Resumo</button>
+  <button data-v="mais"><svg><use href="#i-mais"/></svg>Mais</button>
 </nav>
 
 <script>
@@ -378,7 +597,7 @@ const SENS=['Com fome','Satisfeita','Cheia demais','Comi com pressa','Comi com c
 const MOODS=[['😣','Mal'],['😕','Baixa'],['😐','Ok'],['🙂','Bem'],['😄','Ótima']];
 const PUBLIC=true;
 const NAME=()=>settings.nome||(PUBLIC?'':'Mallu');
-const blank=()=>({corrida:null,rotina:null,exDone:{},supps:[],agua:0,aguaLog:[],treino:false,tipos:[],minutos:'',treinoNotas:'',energia:'',meals:{},humor:null,menteNota:'',sono:'',resp:0});
+const blank=()=>({corrida:null,rotina:null,exDone:{},supps:[],agua:0,aguaLog:[],treino:false,tipos:[],minutos:'',treinoNotas:'',energia:'',meals:{},humor:null,menteNota:'',sono:'',resp:0,habits:[]});
 const ROT={
 A:{n:'Inferiores · quadríceps e glúteo',warm:'5 min de bike ou esteira leve + 2 séries leves de agachamento só com o peso do corpo.',ex:[
  ['a1','Agachamento livre ou no Smith','4 × 8 a 10','90s','Desça até a coxa ficar paralela ao chão, sem tirar o calcanhar do chão.'],
@@ -504,6 +723,8 @@ function renderAll(){
   $('moods').innerHTML='';MOODS.forEach(([e,l],i)=>{const b=document.createElement('button');b.className=day.humor===i?'on':'';b.innerHTML='<b>'+e+'</b>'+l;b.onclick=()=>{day.humor=day.humor===i?null:i;save();renderAll()};$('moods').appendChild(b)});
   keep('mente-nota',day.menteNota);keep('sono',day.sono);
   $('b-count').textContent=day.resp;
+  const HL=(XD.habits&&XD.habits.list)||[];const hd=HL.filter(h=>(day.habits||[]).includes(h)).length;
+  $('h-hab').textContent=HL.length?hd+' de '+HL.length+' feitos':'Monte sua lista de hábitos';
   renderWeek();
 }
 let editing=false;
@@ -620,8 +841,8 @@ $('mente-nota').addEventListener('input',e=>{day.menteNota=e.target.value;save()
 $('sono').addEventListener('input',e=>{day.sono=e.target.value;save()});
 document.querySelectorAll('[data-go]').forEach(t=>t.onclick=()=>show(t.dataset.go));
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>show(b.dataset.v));
-function show(v){if(v==='resumo')renderResumo();document.querySelectorAll('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));scrollTo(0,0);if(v!=='mente'&&run)stopB()}
-async function goDay(d){cur=new Date(d);rotSel=null;runSel=null;day=await loadDay(keyOf(cur));renderAll()}
+function show(v){const R=SUBR[v];if(R)R();const tab=v in SUBR||v==='mais'?'mais':v;document.querySelectorAll('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.v===tab));scrollTo(0,0);if(v!=='mente'&&run)stopB()}
+async function goDay(d){cur=new Date(d);rotSel=null;runSel=null;day=await loadDay(keyOf(cur));renderAll();if($('v-habitos').classList.contains('on'))renderHabitos()}
 $('prev').onclick=()=>{const d=new Date(cur);d.setDate(d.getDate()-1);goDay(d)};
 $('next').onclick=()=>{const d=new Date(cur);d.setDate(d.getDate()+1);if(d<=today)goDay(d)};
 
@@ -685,6 +906,245 @@ document.querySelectorAll('#per button').forEach(b=>b.onclick=()=>{per=b.dataset
 $('pprev').onclick=()=>{pOff--;renderResumo()};
 $('pnext').onclick=()=>{if(pOff<0){pOff++;renderResumo()}};
 
+/* ---------- mais: dados guardados fora do dia ---------- */
+const el=(t,c,txt)=>{const e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e};
+const nid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const XD={},XT={};
+async function getX(n,def){
+  if(XD[n])return XD[n];let v=null;
+  if(mode==='db'){try{const s=await db.doc('data/users/'+uid+'/'+n).get();if(s.exists)v=JSON.parse(JSON.stringify(s.data()))}catch(e){}}
+  if(!v)v=LS.get('x_'+n);
+  XD[n]=Object.assign(def(),v&&typeof v==='object'?v:{});return XD[n];
+}
+function putX(n){
+  const v=XD[n];LS.set('x_'+n,v);toast();
+  if(mode==='db'){clearTimeout(XT[n]);XT[n]=setTimeout(()=>{db.doc('data/users/'+uid+'/'+n).set(JSON.parse(JSON.stringify(v))).catch(()=>{})},400)}
+}
+function pick(id,opts,sel,cb){const box=$(id);box.innerHTML='';opts.forEach(o=>{const b=el('button',o===sel?'on':'',o);b.type='button';b.onclick=()=>{cb(o);pick(id,opts,o,cb)};box.appendChild(b)})}
+function ptsOf(x){const sl=settings.supps||[];const nm=MEALS.filter(([k])=>x.meals&&x.meals[k]&&(x.meals[k].t||'').trim()).length;
+  return [x.agua>=settings.meta*1000,x.treino,nm>=3,x.humor!=null,x.resp>0,sl.length>0&&sl.every(v=>(x.supps||[]).includes(v))].filter(Boolean).length}
+const brl=v=>new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'}).format(v||0);
+const monday=d=>{const m=new Date(d);m.setDate(m.getDate()-((m.getDay()+6)%7));m.setHours(12,0,0,0);return m};
+const cap=t=>t.charAt(0).toUpperCase()+t.slice(1);
+const saveWhere=()=>PUBLIC||mode!=='db'?'Fica salvo só neste celular.':'Fica salvo na sua conta.';
+
+/* hábitos */
+const HAB_LIST=['Ler 10 páginas','Meditar 5 min','Alongar','Dormir antes das 23h'];
+const HABDEF=()=>({list:PUBLIC?[]:HAB_LIST.slice()});
+const HAB_SUGG=['Ler 10 páginas','Meditar 5 min','Alongar','Dormir antes das 23h','Sem celular ao acordar','Tomar sol','Gratidão: 3 coisas','Skin care','Caminhar 20 min','Sem açúcar'];
+let habEdit=false;
+async function renderHabitos(){
+  const H=await getX('habits',HABDEF);
+  if(!H.list.length)habEdit=true;
+  const isT=keyOf(cur)===keyOf(today);
+  $('hab-day').textContent=isT?'Hoje':DIAS[cur.getDay()]+' '+cur.getDate()+' '+MESES[cur.getMonth()];
+  const past=[];for(let i=0;i<60;i++){const d=new Date(today);d.setDate(d.getDate()-i);past.push(d)}
+  const ds=await Promise.all(past.map(d=>loadDay(keyOf(d))));
+  const done=day.habits||[];
+  $('hab-card').classList.toggle('editing',habEdit);$('hab-edit').textContent=habEdit?'Pronto':'Editar lista';
+  $('hab-n').textContent=H.list.length?H.list.filter(h=>done.includes(h)).length+' de '+H.list.length:'';
+  const box=$('hab-list');box.innerHTML='';
+  if(!H.list.length)box.append(el('p','empty','Escolha abaixo os hábitos que você quer construir, ou escreva o seu.'));
+  H.list.forEach(h=>{
+    let s=0;for(let i=(ds[0].habits||[]).includes(h)?0:1;i<60;i++){if((ds[i].habits||[]).includes(h))s++;else break}
+    const r=el('div','hab'+(done.includes(h)?' on':''));
+    const t=el('div');t.style.cssText='flex:1;min-width:0';t.append(el('div','nm',h));
+    const dd=el('div','dots7');for(let i=6;i>=0;i--)dd.append(el('i',(ds[i].habits||[]).includes(h)?'on':''));t.append(dd);
+    r.append(el('div','ck','✓'),t);
+    if(s>=2)r.append(el('span','streak',s+' dias seguidos'));
+    const x=el('button','x','×');x.setAttribute('aria-label','Remover '+h);r.append(x);
+    r.onclick=()=>{if(habEdit)return;const a=(day.habits||[]).slice();const p=a.indexOf(h);p<0?a.push(h):a.splice(p,1);day.habits=a;save();renderAll();renderHabitos()};
+    x.onclick=e=>{e.stopPropagation();H.list=H.list.filter(v=>v!==h);putX('habits');renderAll();renderHabitos()};
+    box.append(r)});
+  const sg=$('hab-sugg');sg.innerHTML='';
+  HAB_SUGG.filter(v=>!H.list.includes(v)).forEach(v=>{const b=el('button',null,'+ '+v);b.onclick=()=>{H.list.push(v);putX('habits');renderAll();renderHabitos()};sg.append(b)});
+}
+$('hab-edit').onclick=()=>{if(habEdit&&!(XD.habits||{list:[]}).list.length)return;habEdit=!habEdit;renderHabitos()};
+$('hab-add').onclick=()=>{const v=$('hab-new').value.trim();const H=XD.habits;if(H&&v&&!H.list.includes(v)){H.list.push(v);putX('habits');$('hab-new').value='';renderAll();renderHabitos()}};
+$('hab-new').addEventListener('keydown',e=>{if(e.key==='Enter')$('hab-add').click()});
+
+/* metas */
+const AREAS=['Saúde','Mente','Carreira','Dinheiro','Relações','Pessoal'];
+let gPer='Do ano',gArea='Saúde';
+function goalEl(G,g){
+  const r=el('div','goal'+(g.done?' on':''));const top=el('div','top');
+  const ck=el('div','ck','✓');ck.setAttribute('role','button');ck.setAttribute('aria-label',g.done?'Desmarcar meta':'Marcar meta como concluída');
+  const b=el('div');b.style.cssText='flex:1;min-width:0';b.append(el('h4',null,g.t));
+  const meta=el('p',null,g.area+' · '+(g.per==='ano'?'meta de '+g.y:'meta de '+MESESL[+g.m.slice(5)-1]+' de '+g.m.slice(0,4)));meta.style.fontSize='12.5px';b.append(meta);
+  const pc=el('span','pc',(g.p||0)+'%');const x=el('button','xx','×');x.setAttribute('aria-label','Apagar meta');
+  top.append(ck,b,pc,x);r.append(top);
+  const rg=el('input');rg.type='range';rg.min=0;rg.max=100;rg.step=5;rg.value=g.p||0;rg.setAttribute('aria-label','Progresso de '+g.t);r.append(rg);
+  rg.oninput=()=>{g.p=+rg.value;pc.textContent=g.p+'%'};
+  rg.onchange=()=>{g.done=g.p>=100;putX('goals');renderMetas()};
+  ck.onclick=()=>{g.done=!g.done;if(g.done)g.p=100;else if(g.p>=100)g.p=90;putX('goals');renderMetas()};
+  x.onclick=()=>{if(confirmDel(r,x)){G.items=G.items.filter(v=>v!==g);putX('goals');renderMetas()}};
+  return r;
+}
+function confirmDel(r,x){if(x.dataset.sure)return true;x.dataset.sure=1;x.textContent='Apagar?';x.style.cssText='width:auto;padding:0 10px;border-radius:99px;font-size:12.5px;color:var(--clay)';setTimeout(()=>{if(x.isConnected){delete x.dataset.sure;x.textContent='×';x.style.cssText=''}},3000);return false}
+async function renderMetas(){
+  const G=await getX('goals',()=>({items:[]}));
+  const y=today.getFullYear(),mk=keyOf(today).slice(0,7);
+  const ano=G.items.filter(g=>g.per==='ano'&&g.y===y),mes=G.items.filter(g=>g.per==='mes'&&g.m===mk),old=G.items.filter(g=>!ano.includes(g)&&!mes.includes(g));
+  $('g-ano-h').textContent='Do ano · '+y;$('g-mes-h').textContent='Do mês · '+MESESL[today.getMonth()];
+  [['g-ano',ano,'Ainda sem metas para o ano.'],['g-mes',mes,'Ainda sem metas para este mês.'],['g-old',old,'']].forEach(([id,list,emp])=>{
+    const box=$(id);box.innerHTML='';if(!list.length)box.append(el('p','empty',emp));list.forEach(g=>box.append(goalEl(G,g)))});
+  $('g-old-w').style.display=old.length?'block':'none';
+  pick('g-per',['Do ano','Do mês'],gPer,v=>gPer=v);pick('g-area',AREAS,gArea,v=>gArea=v);
+}
+$('g-add').onclick=async()=>{const t=$('g-t').value.trim();if(!t){$('g-t').focus();return}const G=await getX('goals',()=>({items:[]}));
+  G.items.push({id:nid(),t,area:gArea,per:gPer==='Do ano'?'ano':'mes',y:today.getFullYear(),m:keyOf(today).slice(0,7),p:0,done:false});$('g-t').value='';putX('goals');renderMetas()};
+
+/* mês a mês */
+let calOff=0;
+async function renderMes(){
+  const s=new Date(today);s.setDate(1);s.setMonth(s.getMonth()+calOff);
+  const nd=new Date(s.getFullYear(),s.getMonth()+1,0).getDate();
+  $('cal-l').textContent=cap(MESESL[s.getMonth()])+' '+s.getFullYear();$('cal-next').disabled=calOff>=0;
+  const ds=[];for(let i=1;i<=nd;i++)ds.push(new Date(s.getFullYear(),s.getMonth(),i,12));
+  const data=await Promise.all(ds.map(d=>d<=today?loadDay(keyOf(d)):null));
+  const box=$('cal');box.innerHTML='';['seg','ter','qua','qui','sex','sáb','dom'].forEach(h=>box.append(el('div','h',h)));
+  for(let i=0;i<(s.getDay()+6)%7;i++)box.append(el('div'));
+  let reg=0,good=0,best=0,run=0;
+  ds.forEach((d,i)=>{const x=data[i];const n=x?ptsOf(x):0;const b=el('button',keyOf(d)===keyOf(cur)?'sel':'',String(d.getDate()));
+    if(!x){b.disabled=true}else{if(n){b.style.background='rgba(79,93,63,'+(0.18+0.82*n/6).toFixed(2)+')';if(n>=3)b.style.color='#fff'}
+      b.setAttribute('aria-label',d.getDate()+' de '+MESESL[d.getMonth()]+': '+n+' de 6 cuidados');b.onclick=()=>goDay(d).then(()=>show('hoje'))}
+    if(n){reg++;run++;best=Math.max(best,run)}else if(x)run=0;if(n>=4)good++;box.append(b)});
+  const g=$('cal-sum');g.innerHTML='';
+  [['var(--olive)','Dias com cuidado',reg,'dias com ao menos 1 registro'],['var(--clay)','Dias completos',good,'com 4 ou mais cuidados'],['var(--sage)','Maior sequência',best,best===1?'dia seguido':'dias seguidos'],['var(--agua)','Água na meta',data.filter(x=>x&&x.agua>=settings.meta*1000).length,'dias no mês']]
+   .forEach(([c,t,v,p])=>{const e=el('div','card');const sm=el('small');const i=el('i');i.style.background=c;sm.append(i,t);e.append(sm,el('b',null,String(v)),el('p',null,p));g.append(e)});
+}
+$('cal-prev').onclick=()=>{calOff--;renderMes()};$('cal-next').onclick=()=>{if(calOff<0){calOff++;renderMes()}};
+
+/* roda da vida */
+const WA=[['Saúde','#6E9DB5'],['Mente','#8A9A78'],['Carreira','#4F5D3F'],['Dinheiro','#C9A45C'],['Amor','#C4825F'],['Família','#B07A5E'],['Lazer','#A9B697'],['Propósito','#7E9399']];
+function drawWheel(W){
+  const R=112,v=a=>W.cur[a]??5;let s='';
+  for(let k=2;k<=10;k+=2)s+='<circle r="'+R*k/10+'" fill="none" stroke="#E7DFD3" stroke-width="1"/>';
+  WA.forEach(([a,c],i)=>{const a0=i/8*2*Math.PI-Math.PI/2,a1=(i+1)/8*2*Math.PI-Math.PI/2,r=R*v(a)/10,am=(a0+a1)/2;
+    if(r>0)s+='<path d="M0 0L'+(r*Math.cos(a0)).toFixed(1)+' '+(r*Math.sin(a0)).toFixed(1)+'A'+r+' '+r+' 0 0 1 '+(r*Math.cos(a1)).toFixed(1)+' '+(r*Math.sin(a1)).toFixed(1)+'Z" fill="'+c+'" fill-opacity=".88" stroke="#FBF8F3" stroke-width="1.5"/>';
+    s+='<line x1="0" y1="0" x2="'+(R*Math.cos(a0)).toFixed(1)+'" y2="'+(R*Math.sin(a0)).toFixed(1)+'" stroke="#E7DFD3"/>';
+    const lx=(R+14)*Math.cos(am),ly=(R+14)*Math.sin(am),co=Math.cos(am),an=co>.3?'start':co<-.3?'end':'middle';
+    s+='<text x="'+lx.toFixed(1)+'" y="'+(ly+4).toFixed(1)+'" text-anchor="'+an+'" font-size="12" font-weight="600" fill="#2F3328">'+a+' <tspan fill="#8D897F" font-weight="500">'+v(a)+'</tspan></text>'});
+  $('wheel').innerHTML=s;
+  const avg=WA.reduce((t,[a])=>t+v(a),0)/8;$('w-avg').textContent='Média geral: '+avg.toFixed(1).replace('.',',')+' de 10';
+}
+async function renderRoda(){
+  const W=await getX('wheel',()=>({cur:{},hist:[]}));
+  const prev=W.hist.filter(h=>h.d!==keyOf(today)).pop()||null;
+  const box=$('w-sl');box.innerHTML='';
+  WA.forEach(([a,c])=>{const r=el('div','wrow');const l=el('div','l');const sp=el('span');const i=el('i');i.style.background=c;sp.append(i,a);
+    const val=el('b',null,String(W.cur[a]??5));const right=el('div');right.style.cssText='display:flex;gap:8px;align-items:baseline';
+    if(prev&&prev.v[a]!=null)right.append(el('small',null,'antes: '+prev.v[a]));right.append(val);l.append(sp,right);
+    const rg=el('input');rg.type='range';rg.min=0;rg.max=10;rg.step=1;rg.value=W.cur[a]??5;rg.style.accentColor=c;rg.setAttribute('aria-label',a);
+    rg.oninput=()=>{W.cur[a]=+rg.value;val.textContent=rg.value;drawWheel(W)};rg.onchange=()=>putX('wheel');
+    r.append(l,rg);box.append(r)});
+  drawWheel(W);
+  const h0=W.hist.length?W.hist[W.hist.length-1]:null;
+  $('w-last').textContent=h0?(h0.d===keyOf(today)?'Avaliação de hoje salva ✓':'Última avaliação salva: '+(+h0.d.slice(8))+' de '+MESESL[+h0.d.slice(5,7)-1]):'Mexa nas notas e salve para comparar no mês que vem.';
+}
+$('w-save').onclick=async()=>{const W=await getX('wheel',()=>({cur:{},hist:[]}));const v={};WA.forEach(([a])=>v[a]=W.cur[a]??5);
+  W.hist=W.hist.filter(h=>h.d!==keyOf(today)).concat({d:keyOf(today),v});W.hist=W.hist.slice(-36);putX('wheel');renderRoda()};
+
+/* revisão da semana */
+let revOff=0;
+const RVN=[['😣','Difícil'],['😕','Pesada'],['😐','Ok'],['🙂','Boa'],['😄','Ótima']];
+async function renderRev(){
+  const RV=await getX('reviews',()=>({w:{}}));
+  const m=monday(today);m.setDate(m.getDate()+7*revOff);const k=keyOf(m);const e=new Date(m);e.setDate(m.getDate()+6);
+  $('rv-l').textContent=m.getDate()+' '+MESES[m.getMonth()]+' – '+e.getDate()+' '+MESES[e.getMonth()];$('rv-next').disabled=revOff>=0;
+  const ds=[];for(let i=0;i<7;i++){const d=new Date(m);d.setDate(m.getDate()+i);if(d<=today)ds.push(d)}
+  const data=await Promise.all(ds.map(d=>loadDay(keyOf(d))));
+  const tr=data.filter(x=>x.treino).length,ag=data.filter(x=>x.agua>=settings.meta*1000).length,hs=data.map(x=>x.humor).filter(v=>v!=null);
+  const hb=data.reduce((t,x)=>t+(x.habits||[]).length,0);
+  $('rv-sum').textContent=data.length?`Treino em ${tr} ${tr===1?'dia':'dias'}, água na meta em ${ag}, ${hb} ${hb===1?'hábito marcado':'hábitos marcados'}${hs.length?' e humor médio "'+MOODS[Math.round(hs.reduce((a,b)=>a+b,0)/hs.length)][1].toLowerCase()+'"':''}.`:'Esta semana ainda não começou.';
+  const r=RV.w[k]||{};
+  const set=(f,v)=>{RV.w[k]=Object.assign({},RV.w[k],{[f]:v});putX('reviews')};
+  [['rv-bom','bom'],['rv-apr','apr'],['rv-dif','dif'],['rv-foco','foco']].forEach(([id,f])=>{keep(id,r[f]||'');$(id).oninput=e=>set(f,e.target.value)});
+  const nb=$('rv-nota');nb.innerHTML='';RVN.forEach(([em,l],i)=>{const b=el('button',r.nota===i?'on':'');b.innerHTML='<b>'+em+'</b>';b.append(l);b.onclick=()=>{set('nota',r.nota===i?null:i);renderRev()};nb.append(b)});
+  const n=Object.values(RV.w).filter(v=>v&&(v.nota!=null||['bom','apr','dif','foco'].some(f=>(v[f]||'').trim()))).length;
+  $('rv-count').textContent=n?n+(n===1?' revisão feita até agora':' revisões feitas até agora'):'';
+}
+$('rv-prev').onclick=()=>{revOff--;renderRev()};$('rv-next').onclick=()=>{if(revOff<0){revOff++;renderRev()}};
+
+/* mural de sonhos */
+const DEM=['✈️','🏡','💼','📚','💍','🏃‍♀️','🌎','💰','🎓','🧘‍♀️','🐶','🎨'];
+let dEm='✈️',dImg=null;
+function shrink(file){return new Promise((res,rej)=>{const fr=new FileReader();fr.onload=()=>{const im=new Image();im.onload=()=>{const k=Math.min(1,420/Math.max(im.width,im.height));const c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);res(c.toDataURL('image/jpeg',.72))};im.onerror=rej;im.src=fr.result};fr.onerror=rej;fr.readAsDataURL(file)})}
+async function renderMural(){
+  const D=await getX('dreams',()=>({items:[]}));
+  const g=$('d-grid');g.innerHTML='';
+  if(!D.items.length){const p=el('p','empty','Seu mural está vazio. Comece com um sonho grande ou pequeno.');p.style.gridColumn='1 / -1';g.append(p)}
+  const BG=['g','c','b','s'];
+  D.items.forEach((d,i)=>{const c=el('div','dream'+(d.done?' done':''));const pc=el('div','pic '+BG[i%4]);
+    if(d.img){const im=el('img');im.src=d.img;im.alt='';pc.append(im)}else pc.append(el('span','em',d.em||'🌟'));
+    if(d.done)pc.append(el('span','badge','Realizado ✓'));
+    const b=el('div','b');b.append(el('h4',null,d.t));
+    const ok=el('button','ok-btn','✓');ok.setAttribute('aria-label',d.done?'Desmarcar realizado':'Marcar como realizado');ok.onclick=()=>{d.done=!d.done;putX('dreams');renderMural()};
+    const x=el('button','xx','×');x.setAttribute('aria-label','Tirar do mural');x.onclick=()=>{if(confirmDel(c,x)){D.items=D.items.filter(v=>v!==d);putX('dreams');renderMural()}};
+    b.append(ok,x);c.append(pc,b);g.append(c)});
+  const eb=$('d-em');eb.innerHTML='';DEM.forEach(em=>{const b=el('button',!dImg&&em===dEm?'on':'',em);b.type='button';b.onclick=()=>{dEm=em;dImg=null;$('d-file-l').textContent='Adicionar foto';renderMural()};eb.append(b)});
+}
+$('d-file').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{dImg=await shrink(f);$('d-file-l').textContent='Foto escolhida ✓'}catch(err){$('d-file-l').textContent='Não consegui abrir essa foto'}e.target.value='';renderMural()};
+$('d-add').onclick=async()=>{const t=$('d-t').value.trim();if(!t){$('d-t').focus();return}const D=await getX('dreams',()=>({items:[]}));
+  D.items.unshift({id:nid(),t,em:dEm,img:dImg,done:false});$('d-t').value='';dImg=null;$('d-file-l').textContent='Adicionar foto';putX('dreams');renderMural()};
+
+/* leituras */
+const BST=[['lendo','Lendo agora'],['quero','Quero ler'],['lido','Lidos']];
+let bSt='Lendo agora';
+async function renderLeit(){
+  const B=await getX('books',()=>({items:[]}));
+  const w=$('b-lists');w.innerHTML='';
+  BST.forEach(([k,l])=>{const list=B.items.filter(b=>b.st===k);if(!list.length&&k!=='lendo')return;
+    w.append(el('div','sec',l+(list.length?' · '+list.length:'')));const c=el('div','card');c.style.padding='4px 16px';
+    if(!list.length)c.append(el('p','empty','Nenhum livro em leitura agora.'));
+    list.forEach(b=>{const r=el('div','book');const top=el('div','top');const t=el('div');t.style.cssText='flex:1;min-width:0';t.append(el('h4',null,b.t));
+      if(b.a){const p=el('p',null,b.a);p.style.fontSize='12.5px';t.append(p)}
+      const x=el('button','xx','×');x.setAttribute('aria-label','Apagar livro');x.onclick=()=>{if(confirmDel(r,x)){B.items=B.items.filter(v=>v!==b);putX('books');renderLeit()}};
+      top.append(t,x);r.append(top);
+      if(k==='lendo'){const pg=el('div','pg');const inp=el('input');inp.type='number';inp.min=0;inp.inputMode='numeric';inp.value=b.pg||'';inp.placeholder='0';inp.setAttribute('aria-label','Página atual');
+        pg.append('Página',inp,b.tot?'de '+b.tot:'');r.append(pg);
+        if(b.tot){const pr=el('div','prog');const f=el('div');f.style.width=Math.min(100,Math.round((b.pg||0)/b.tot*100))+'%';pr.append(f);r.append(pr)}
+        inp.onchange=()=>{b.pg=+inp.value||0;if(b.tot&&b.pg>=b.tot){b.st='lido';b.fim=keyOf(today)}putX('books');renderLeit()}}
+      const mv=el('div','mini');BST.filter(([kk])=>kk!==k).forEach(([kk,ll])=>{const bt=el('button',null,kk==='lido'?'Terminei ✓':'→ '+ll);bt.onclick=()=>{b.st=kk;if(kk==='lido')b.fim=keyOf(today);putX('books');renderLeit()};mv.append(bt)});r.append(mv);
+      c.append(r)});
+    w.append(c)});
+  pick('b-st',BST.map(x=>x[1]),bSt,v=>bSt=v);
+}
+$('b-add').onclick=async()=>{const t=$('b-t').value.trim();if(!t){$('b-t').focus();return}const B=await getX('books',()=>({items:[]}));
+  B.items.unshift({id:nid(),t,a:$('b-a').value.trim(),st:BST.find(x=>x[1]===bSt)[0],pg:0,tot:+$('b-tot').value||0});$('b-t').value='';$('b-a').value='';$('b-tot').value='';putX('books');renderLeit()};
+
+/* dinheiro */
+const CAT_S=['Mercado','Casa','Transporte','Saúde','Lazer','Roupas','Educação','Outros'],CAT_E=['Salário','Extra','Outros'];
+const CEM={Mercado:'🛒',Casa:'🏠',Transporte:'🚗',Saúde:'💊',Lazer:'🎉',Roupas:'👗',Educação:'📚',Outros:'🧾',Salário:'💼',Extra:'✨'};
+let mOff=0,mTipo='s',mCat='Mercado';
+async function renderDin(){
+  const M=await getX('money',()=>({items:[]}));
+  const s=new Date(today);s.setDate(1);s.setMonth(s.getMonth()+mOff);const mk=keyOf(s).slice(0,7);
+  $('m-l').textContent=cap(MESESL[s.getMonth()])+' '+s.getFullYear();$('m-next').disabled=mOff>=0;
+  const its=M.items.filter(i=>i.d.slice(0,7)===mk).sort((a,b)=>b.d.localeCompare(a.d)||b.id.localeCompare(a.id));
+  const ent=its.filter(i=>i.tipo==='e').reduce((t,i)=>t+i.v,0),sai=its.filter(i=>i.tipo==='s').reduce((t,i)=>t+i.v,0);
+  const sm=$('m-sum');sm.innerHTML='';[['Entradas',ent,'var(--olive)'],['Saídas',sai,'var(--clay)'],['Saldo',ent-sai,ent-sai<0?'var(--clay)':'var(--ink)']].forEach(([l,v,c])=>{const e=el('div','card');const b=el('b',null,brl(v));b.style.color=c;e.append(el('small',null,l),b);sm.append(e)});
+  const cats={};its.filter(i=>i.tipo==='s').forEach(i=>cats[i.cat]=(cats[i.cat]||0)+i.v);
+  const cw=$('m-cat');cw.innerHTML='';const ce=Object.entries(cats).sort((a,b)=>b[1]-a[1]);
+  if(!ce.length)cw.append(el('p','empty','Sem gastos neste mês.'));
+  ce.forEach(([c,v])=>{const r=el('div','cbar');const l=el('div','l');l.append(el('b',null,(CEM[c]||'🧾')+' '+c),el('span',null,brl(v)+' · '+Math.round(v/sai*100)+'%'));const pr=el('div','prog');const f=el('div');f.style.width=Math.round(v/ce[0][1]*100)+'%';pr.append(f);r.append(l,pr);cw.append(r)});
+  const lw=$('m-list');lw.innerHTML='';if(!its.length)lw.append(el('p','empty','Nenhum lançamento neste mês.'));
+  its.forEach(i=>{const r=el('div','mrow');const t=el('div','t');t.append(el('h4',null,i.desc||i.cat),el('p',null,i.cat+' · '+(+i.d.slice(8))+' '+MESES[+i.d.slice(5,7)-1]));
+    const v=el('span','v',(i.tipo==='e'?'+ ':'− ')+brl(i.v));v.style.color=i.tipo==='e'?'var(--olive)':'var(--ink)';
+    const x=el('button','xx','×');x.setAttribute('aria-label','Apagar lançamento');x.onclick=()=>{if(confirmDel(r,x)){M.items=M.items.filter(z=>z!==i);putX('money');renderDin()}};
+    r.append(el('span','ebox',CEM[i.cat]||'🧾'),t,v,x);lw.append(r)});
+  const cl=mTipo==='s'?CAT_S:CAT_E;if(!cl.includes(mCat))mCat=cl[0];pick('m-cats',cl,mCat,v=>mCat=v);
+  if(!$('m-d').value)$('m-d').value=keyOf(today);
+  $('m-priv').textContent=saveWhere()+' Use para enxergar seus hábitos de gasto, sem culpa.';
+}
+document.querySelectorAll('#m-tipo button').forEach(b=>b.onclick=()=>{mTipo=b.dataset.t;document.querySelectorAll('#m-tipo button').forEach(x=>x.classList.toggle('on',x===b));renderDin()});
+$('m-add').onclick=async()=>{const v=Math.round((parseFloat(String($('m-v').value).replace(',','.'))||0)*100)/100;if(!(v>0)){$('m-v').focus();return}const d=$('m-d').value||keyOf(today);
+  const M=await getX('money',()=>({items:[]}));M.items.push({id:nid(),d,tipo:mTipo,v,cat:mCat,desc:$('m-desc').value.trim()});$('m-v').value='';$('m-desc').value='';
+  const dd=new Date(d+'T12:00');mOff=(dd.getFullYear()-today.getFullYear())*12+dd.getMonth()-today.getMonth();if(mOff>0)mOff=0;putX('money');renderDin()};
+$('m-prev').onclick=()=>{mOff--;renderDin()};$('m-next').onclick=()=>{if(mOff<0){mOff++;renderDin()}};
+
+const SUBR={resumo:renderResumo,habitos:renderHabitos,metas:renderMetas,mes:renderMes,roda:renderRoda,rev:renderRev,mural:renderMural,leit:renderLeit,din:renderDin};
+
 /* ---------- respiração ---------- */
 let run=false,tm=null,cyc=0;const C=$('circle');const ST=[['Inspire',4,1.55],['Segure',4,1.55],['Solte',6,1]];
 function step(i){if(!run)return;if(i===0){cyc++;$('b-txt').textContent='Ciclo '+cyc+' de 6'}if(cyc>6){endB();return}
@@ -696,6 +1156,7 @@ $('b-btn').onclick=()=>{if(run)stopB();else{run=true;cyc=0;$('b-btn').textConten
 /* ---------- início ---------- */
 (async()=>{
   settings=Object.assign(settings,LS.get('settings')||{});
+  await getX('habits',HABDEF);
   day=await loadDay(keyOf(cur));renderAll();
   if(PUBLIC){$('credit').style.display='block';if(!settings.nome)$('welcome').classList.add('on');
     $('w-go').onclick=()=>{settings.nome=$('w-nome').value.trim();if(!settings.supps||!LS.get('settings'))settings.supps=[];saveSettings();$('welcome').classList.remove('on');renderAll()};
@@ -709,6 +1170,7 @@ $('b-btn').onclick=()=>{if(run)stopB();else{run=true;cyc=0;$('b-btn').textConten
       const [d,u]=await Promise.all([window.claude.use('db'),window.claude.use('user')]);
       if(d&&u){uid=await u.id();if(uid){db=d;mode='db';cache={};
         try{const s=await db.doc('data/users/'+uid+'/settings').get();if(s.exists)settings=Object.assign(settings,s.data())}catch(e){}
+        for(const k in XD)delete XD[k];await getX('habits',HABDEF);
         day=await loadDay(keyOf(cur));renderAll();st('Seus registros ficam salvos na sua conta')}}
     }
   }catch(e){}
