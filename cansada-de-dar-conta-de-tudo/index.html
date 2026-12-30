@@ -246,7 +246,7 @@ footer p{max-width:50em}
 #vira .palco,#caps .palco{height:100vh;height:100lvh}
 @media(max-width:640px){[data-o]{width:min(var(--lm),19vh);z-index:2!important}#caps .palco{justify-content:flex-start;padding-top:max(92px,14vh)}.trilho article{transition:none}.trilho b{transition:none}}
 .hora{color:#7F9BF2;transform-origin:50% 60%;z-index:2}
-.ceu,.astro{position:absolute;pointer-events:none}.ceu{inset:0}
+.pilha{z-index:3}.ceu,.astro{position:absolute;pointer-events:none}.ceu{inset:0}
 .astro{left:0;top:0;width:min(17vw,9.5vh);aspect-ratio:1;border-radius:50%;background:#FFC93C;box-shadow:0 0 60px #FFC93C88;will-change:transform}
 .astro.lua{background:#E8EEFF;box-shadow:0 0 50px #BFD4FF77}
 </style>
@@ -317,7 +317,7 @@ footer p{max-width:50em}
       const [cr, cg, cb] = tom(q); ceu.style.background = `linear-gradient(180deg,rgb(${cr} ${cg} ${cb}/.95),rgb(${cr} ${cg} ${cb}/.55) 60%,transparent)`;
       astros.forEach((e, i) => {
         const t = i ? (q - 1100) / 520 : (q - 330) / 810, d = e.offsetWidth;
-        e.style.opacity = lim(Math.sin(lim(t) * Math.PI) * 5); e.style.transform = `translate(${vw * (.02 + t * .96) - d / 2}px,${vh * (.62 - Math.sin(lim(t) * Math.PI) * .2) - d / 2}px)`;
+        e.style.opacity = lim(Math.sin(lim(t) * Math.PI) * 5); e.style.transform = `translate(${vw * (.02 + t * .96) - d / 2}px,${vh * (.62 - Math.sin(lim(t) * Math.PI) * (vw <= 640 ? .2 : .1)) - d / 2}px)`;
       });
       cartas.forEach((c, i) => {
         const fimc = .04 + .74 * (quando[i] - 390) / 1000 + .012, k = i ? seg(p, fimc - .06, fimc) : 1, s = Math.sin(i * 2.4), z = Math.cos(i * 1.7);
