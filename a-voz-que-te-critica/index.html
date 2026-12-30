@@ -226,7 +226,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--sol);outline-offse
 footer{padding:36px max(22px,calc(50vw - 560px));border-top:1px solid color-mix(in srgb,var(--creme) 22%,transparent);font-size:14.5px;color:var(--rosa)}
 footer p+p{margin-top:8px}
 footer p{max-width:50em}
-.calmo .cena{height:auto!important}.calmo .palco{position:relative;height:auto;min-height:100vh}.calmo .trilho{width:auto;overflow-x:auto}.calmo .trilho article{flex:none}.calmo *{animation:none!important;transition:none!important}
+.calmo #abre,.calmo #caps{height:auto!important}.calmo #abre .palco,.calmo #caps .palco{position:relative;height:auto;min-height:100vh}.calmo .trilho{width:auto;overflow-x:auto}.calmo .trilho article{flex:none}.calmo *{animation:none!important;transition:none!important}
 </style>
 <section class="bloco faq">
   <h2>Dúvidas frequentes</h2>
@@ -239,6 +239,13 @@ footer p{max-width:50em}
   <p>Mallu Rios, psicóloga, CRP 06/234141 · @mallu_rios</p>
   <p>Material educativo, não substitui psicoterapia nem avaliação médica. Em sofrimento intenso, ligue 188 (CVV), 24 horas e gratuito.</p>
 </footer>
+
+<style>
+/* celular */
+#vira .palco,#caps .palco{height:100vh;height:100lvh}
+@media(max-width:640px){[data-o]{width:min(var(--lm),19vh);z-index:2!important}#caps .palco{justify-content:flex-start;padding-top:max(92px,14vh)}.trilho article{transition:none}.trilho b{transition:none}}
+@media(max-width:640px){[data-m="14,17"]{width:min(14vw,7vh)}[data-m="23,62"]{width:min(27vw,13vh)}}
+</style>
 
 <script>
 {
@@ -273,6 +280,7 @@ footer p{max-width:50em}
 
   const size = () => { if (!calm) caps.style.height = trilho.scrollWidth - innerWidth + innerHeight * 1.15 + "px"; };
 
+  const toque = !calm && !matchMedia("(hover:hover)").matches, ofr = one(".oferta"), ofl = one(".oferta .livro"), nums = all(".trilho article");
   const draw = () => {
     const vw = innerWidth, vh = innerHeight;
     if (near(abre)) {
@@ -289,28 +297,31 @@ footer p{max-width:50em}
       for (const o of objs) {
         const ox = small ? o.a : o.x, oy = small ? o.b : o.y;
         const f = seg(p, .02, .6) * o.d * (small ? 1.7 : 1), w2 = o.e.offsetWidth, h2 = o.e.offsetHeight;
-        const x = vw * ox / 100 - w2 / 2 + (ox - 50) / 50 * f * vw * .55 - mx * 60 * o.d, y = vh * oy / 100 - h2 / 2 + (oy - 50) / 50 * f * vh * .6 - my * 46 * o.d;
+        const alto = small && oy > 50 ? Math.min(vh * oy / 100, chama.offsetTop - h2 / 2 + 6) : vh * oy / 100;
+        const x = vw * ox / 100 - w2 / 2 + (ox - 50) / 50 * f * vw * .55 - mx * 60 * o.d, y = alto - h2 / 2 + (oy - 50) / 50 * f * vh * .6 - my * 46 * o.d;
         o.e.style.transform = `translate(${x}px,${y}px) scale(${1 + f * .9}) rotate(${f * 60 * o.s}deg)`;
       }
     }
     if (near(espera)) {
-      const p = calm ? 1 : prog(espera), m = seg(p, .87, .94);
+      const p = prog(espera), m = seg(p, .87, .94);
       const v = lim(p / .84) * 5.999, n0 = Math.floor(v), f = v - n0, gira = f > .72 && n0 < 5 ? (f - .72) / .28 : 0;
       const qual = gira > .5 ? n0 + 1 : n0, boa = qual % 2;
       if (fala.textContent !== falas[qual]) fala.textContent = falas[qual];
       dono.textContent = boa ? "A voz que acolhe" : "A voz que critica";
-      espelho.style.transform = `translateY(${-m * vh * .1}px) rotateY(${gira < .5 ? gira * 180 : (gira - 1) * 180}deg) scale(${1 - m * .16})`;
+      espelho.style.transform = `translateY(${-m * vh * .1}px) rotateY(${calm ? 0 : gira < .5 ? gira * 180 : (gira - 1) * 180}deg) scale(${1 - m * .16})`;
       espelho.style.background = boa ? "linear-gradient(135deg,#FFF4D8,#F6CF7C)" : ""; espelho.style.color = boa ? "#3A2203" : "";
-      halo.style.opacity = boa ? .75 : 0; dono.style.opacity = 1 - seg(p, .85, .89);
+      fala.style.opacity = calm ? Math.abs(gira * 2 - 1) : 1; halo.style.opacity = boa ? .75 : 0; dono.style.opacity = 1 - seg(p, .85, .89);
       moral.style.opacity = m; moral.style.translate = `0 ${(1 - m) * 40}px`;
     }
     if (near(vira)) {
-      const p = calm ? 1 : prog(vira), c = seg(p, .06, .36), out = seg(p, .3, .5);
+      const p = prog(vira), c = calm ? 1 : seg(p, .06, .36), out = calm ? 1 : seg(p, .3, .5);
       sol.style.clipPath = `circle(${c * Math.hypot(vw, vh) * .55}px at 50% 50%)`;
-      flor.style.transform = `translate(${out * vw * .46}px,${out * vh * (vw <= 640 ? .53 : .42)}px) scale(${.55 + seg(p, 0, .3) * .6}) rotate(${p * 260}deg)`;
+      flor.style.transform = `translate(${out * vw * .46}px,${out * vh * (vw <= 640 ? .6 : .42)}px) scale(${.55 + seg(p, 0, .3) * .6}) rotate(${calm ? 0 : p * 260}deg)`;
       light(frase, seg(p, .36, .8), .14); solp.style.opacity = seg(p, .78, .9);
     }
     if (!calm && near(caps)) trilho.style.transform = `translateX(${-lim((prog(caps) - .04) / .92) * (trilho.scrollWidth - vw)}px)`;
+    if (toque && near(caps)) nums.forEach(a => { const q = a.getBoundingClientRect(), t = lim(1 - Math.abs(q.left + q.width / 2 - vw / 2) / (vw * .7)); a.firstElementChild.style.transform = `scale(${.8 + t * .28})`; a.style.transform = `translateY(${(1 - t) * 22}px) rotate(${(q.left + q.width / 2 - vw / 2) / vw * 2.5}deg)`; });
+    if (toque && near(ofr)) { const q = ofl.parentElement.getBoundingClientRect(), t = lim((vh - q.top) / (vh + q.height)); ofl.style.setProperty("--ry", 46 - t * 92 + "deg"); ofl.style.setProperty("--rx", 9 - t * 14 + "deg"); }
     const lr = leque.getBoundingClientRect(), ab = calm ? 1 : seg((vh - lr.top) / (vh * .95), .15, 1), lx = Math.min(folhas[0].offsetWidth * .98, vw * .27);
     folhas.forEach((f, i) => { const k = [-1, 1, 0][i]; f.style.transform = `translate(${k * lx * ab}px,${Math.abs(k) * 34 * ab + (1 - ab) * 90}px) rotate(${k * 9 * ab}deg)`; });
     for (const q of quem) { const r = q.e.getBoundingClientRect(); light(q.w, calm ? 1 : lim((vh * .88 - r.top) / (vh * .5)), .18); }
